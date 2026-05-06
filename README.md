@@ -7,6 +7,6 @@
 You can play  projects I've worked on here on my [itch.io page](https://froguy.itch.io/). You can also check out my other work on my [personal website](https://safroniohdz.weebly.com/). 
 
 ### 🛠️**Tools**
-   * Languages: C++, C#, SQL, Python, CSS. 
+   * Languages: C++, C#, SQL, CSS. 
    * Game Engines: Unity, Construct 3, Twine.
    * Softwares: Canva, PiskelApp, Krita, Aseprite, PhotoPea.
