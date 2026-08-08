@@ -9,4 +9,4 @@ You can play  projects I've worked on here on my [itch.io page](https://froguy.i
 ### 🛠️**Tools**
    * Languages: C++, C#, SQL, CSS. 
    * Game Engines: Unity, Construct 3, Twine.
-   * Softwares: Canva, PiskelApp, Krita, Aseprite, PhotoPea.
+   * Softwares: PiskelApp, Krita, Aseprite, PhotoPea.
